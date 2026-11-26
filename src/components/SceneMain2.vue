@@ -43,9 +43,9 @@ onMounted(async () => {
   await nextTick();
   storeSceneMain.addQuestionLevel1();
   await nextTick();
-  console.log(nrZetawuPytanScena1.value);
+  //console.log(nrZetawuPytanScena1.value);
   await nextTick();
-  console.log(storeSceneMain.kolekcjaPytan);
+  //console.log(storeSceneMain.kolekcjaPytan);
 });
 
 onUnmounted(() => {
@@ -54,7 +54,7 @@ onUnmounted(() => {
 
 async function odpowiedz1Click() {
   if (!storeSceneMain.ifZablokowanaOdpowiedz) {
-    console.log("odp1");
+    //console.log("odp1");
     storeFocus.focusOff();
     await nextTick();
     storeSceneMain.Odpowiedz1(1);
@@ -75,7 +75,7 @@ async function odpowiedz1ClickWithFocus(event: any) {
     event.preventDefault();
     storeFocus.focusOn();
     await nextTick();
-    console.log("odp1");
+    //console.log("odp1");
     storeSceneMain.Odpowiedz1(1);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -92,7 +92,7 @@ async function odpowiedz2Click() {
   if (!storeSceneMain.ifZablokowanaOdpowiedz) {
     storeFocus.focusOff();
     await nextTick();
-    console.log("odp2");
+    //console.log("odp2");
     storeSceneMain.Odpowiedz1(2);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -111,7 +111,7 @@ async function odpowiedz2ClickWithFocus(event: any) {
     event.preventDefault();
     storeFocus.focusOn();
     await nextTick();
-    console.log("odp2");
+    //console.log("odp2");
     storeSceneMain.Odpowiedz1(2);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -128,7 +128,7 @@ async function odpowiedz3Click() {
   if (!storeSceneMain.ifZablokowanaOdpowiedz) {
     storeFocus.focusOff();
     await nextTick();
-    console.log("odp3");
+    //console.log("odp3");
     storeSceneMain.Odpowiedz1(3);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -147,7 +147,7 @@ async function odpowiedz3ClickWithFocus(event: any) {
     event.preventDefault();
     storeFocus.focusOn;
     await nextTick();
-    console.log("odp3");
+    //console.log("odp3");
     storeSceneMain.Odpowiedz1(3);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -164,7 +164,7 @@ async function odpowiedz4Click() {
   if (!storeSceneMain.ifZablokowanaOdpowiedz) {
     storeFocus.focusOff;
     await nextTick();
-    console.log("odp4");
+    //console.log("odp4");
     storeSceneMain.Odpowiedz1(4);
     await nextTick();
     if (storeSceneMain.ifPrawidlowaOdpowiedz) {
@@ -182,7 +182,7 @@ async function odpowiedz4ClickWithFocus(event: any) {
   event.preventDefault();
   storeFocus.focusOn;
   await nextTick();
-  console.log("odp4");
+  //console.log("odp4");
   storeSceneMain.Odpowiedz1(4);
   await nextTick();
   if (storeSceneMain.ifPrawidlowaOdpowiedz) {

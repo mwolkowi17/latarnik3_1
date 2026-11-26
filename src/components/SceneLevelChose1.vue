@@ -11,7 +11,7 @@ const storeFocus = useFocusStore();
 const wybierzLevel1Ref = useTemplateRef("level1");
 
 onMounted(() => {
-  console.log(storeFocus.ifLevelChoseInFocus);
+  //console.log(storeFocus.ifLevelChoseInFocus);
   if (storeFocus.ifLevelChoseInFocus) {
     wybierzLevel1Ref.value?.focus();
   }

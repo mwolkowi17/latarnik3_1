@@ -28,7 +28,7 @@ export const useKolaStore = defineStore("kola_store", () => {
   async function UsunJedna() {
     ifSkorzystałZKola.value = true;
     await nextTick();
-    console.log("usuwam jedą odpwowiedź");
+    //console.log("usuwam jedą odpwowiedź");
     ifSeventy.value = false;
     if (
       metodyPomocnicze.sprawdzOdpowiedz(1, storeSceneMain.nrOdpowiedziDobrej) !=
@@ -57,7 +57,7 @@ export const useKolaStore = defineStore("kola_store", () => {
     ifSkorzystałZKola.value = true;
     await nextTick();
     let jendaJuzJest = 0;
-    console.log("usuwam dwie");
+    //console.log("usuwam dwie");
     ifFifty.value = false;
     if (
       metodyPomocnicze.sprawdzOdpowiedz(1, storeSceneMain.nrOdpowiedziDobrej) !=
