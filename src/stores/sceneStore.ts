@@ -117,7 +117,7 @@ export const useSceneStore = defineStore("storeScene1", () => {
     if (
       metodyPomocnicze.sprawdzOdpowiedz(
         nrWybranegoPytania,
-        nrOdpowiedziDobrej.value
+        nrOdpowiedziDobrej.value,
       ) === true
     ) {
       //console.log("prawidłowa odpowiedz");
@@ -126,7 +126,7 @@ export const useSceneStore = defineStore("storeScene1", () => {
     if (
       metodyPomocnicze.sprawdzOdpowiedz(
         nrWybranegoPytania,
-        nrOdpowiedziDobrej.value
+        nrOdpowiedziDobrej.value,
       ) === false
     ) {
       //console.log("zła odpowiedz");
@@ -204,7 +204,7 @@ export const useSceneStore = defineStore("storeScene1", () => {
     nrKolejki.value = 0;
     await nextTick();
     kolekcjaPytan.value = gameData.poziom1;
-    console.log(kolekcjaPytan.value);
+    //console.log(kolekcjaPytan.value);
   }
 
   return {
